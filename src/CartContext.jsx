@@ -16,7 +16,7 @@ export const CartProvider = ({children}) => {
     const [deliveryDetails,setDeliveryDetails] = useState({firstName:"",lastName:"",address:"",city:"",zipCode:"",mobile:"",email:""})
     
     // CheckAnimation.jsx state
-    const [show,setShow] = useState(false)
+    const [show,setShow] = useState(true)
     
     const addToCart = (product) => {
         setCartItems(prev => {

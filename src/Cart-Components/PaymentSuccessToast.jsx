@@ -9,7 +9,7 @@ const PaymentSuccessToast = () => {
   const navigate = useNavigate();
   return (
     <div>
-      {show && <div onClick={() => setShow(false)} className='fixed inset-0 z-50 bg-black/60 flex items-center justify-center '>
+      {show && <div onClick={() => setShow(false)} className='fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4'>
         <div className='flex-1 max-w-md flex flex-col justify-center items-center bg-emerald-50 py-10 rounded-3xl  pointer-events-auto'>
           <h1 className="relative flex items-center justify-center">
 
