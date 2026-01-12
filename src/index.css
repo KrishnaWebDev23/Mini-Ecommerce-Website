@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+.swiper-pagination-progressbar {
+  top: auto !important;
+  bottom: 0 !important;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.5s ease-in-out;
+
+}
+/* Toast */
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+
+
+
+
+
